@@ -1,0 +1,37 @@
+{
+  "manifest_version": 2,
+  "version": "1.0",
+  "name": "Lumina",
+  "theme": {
+    "images": {
+      "additional_backgrounds": [
+        "images/bg-011-d53e0d0d1538ed554a90e056a2f04eca.svg"
+      ]
+    },
+    "properties": {
+      "additional_backgrounds_alignment": [
+        "top"
+      ],
+      "additional_backgrounds_tiling": [
+        "repeat"
+      ]
+    },
+    "colors": {
+      "toolbar": "rgb(243, 242, 248)",
+      "toolbar_text": "rgb(107, 93, 211)",
+      "frame": "rgb(130, 130, 216)",
+      "tab_background_text": "rgb(243, 242, 248)",
+      "toolbar_field": "rgb(255, 255, 255)",
+      "toolbar_field_text": "rgb(107, 93, 211)",
+      "tab_line": "rgb(107, 93, 211)",
+      "popup": "rgba(243, 242, 248, 0.9)",
+      "popup_text": "rgb(46, 46, 46)",
+      "frame_inactive": "rgb(186, 186, 189)",
+      "icons_attention": "rgb(183, 129, 3)",
+      "popup_border": "rgb(45, 139, 190)",
+      "sidebar_border": "rgb(65, 154, 202)",
+      "tab_text": "rgb(0, 0, 0)",
+      "tab_loading": "rgb(107, 93, 211)"
+    }
+  }
+}
